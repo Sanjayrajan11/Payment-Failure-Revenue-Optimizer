@@ -1,0 +1,47 @@
+{
+  "Conservative Recovery": {
+    "transactions_targeted": 1065,
+    "expected_successful_recoveries": 737.5678857147996,
+    "expected_recovered_gmv": 15186340.14,
+    "optimization_cost": 2130.0,
+    "net_recovered_revenue": 1098399.45,
+    "recovery_rate": 0.692552005366009,
+    "roi": 515.6804929577464
+  },
+  "Balanced Recovery": {
+    "transactions_targeted": 2663,
+    "expected_successful_recoveries": 1831.9250123445554,
+    "expected_recovered_gmv": 20095790.52,
+    "optimization_cost": 5326.0,
+    "net_recovered_revenue": 1450709.83,
+    "recovery_rate": 0.6879177665582258,
+    "roi": 272.38261922643636
+  },
+  "Aggressive Recovery": {
+    "transactions_targeted": 5327,
+    "expected_successful_recoveries": 3615.5846226065332,
+    "expected_recovered_gmv": 23786140.89,
+    "optimization_cost": 10654.0,
+    "net_recovered_revenue": 1711946.1,
+    "recovery_rate": 0.6787281063650334,
+    "roi": 160.68576121644452
+  },
+  "Gateway Optimization": {
+    "transactions_targeted": 2856,
+    "expected_successful_recoveries": 2438.385019855917,
+    "expected_recovered_gmv": 17156604.48,
+    "optimization_cost": 8568.0,
+    "net_recovered_revenue": 1264488.64,
+    "recovery_rate": 0.8537762674565537,
+    "roi": 147.58270774976657
+  },
+  "Combined Optimization": {
+    "transactions_targeted": 3712,
+    "expected_successful_recoveries": 2758.1323409095585,
+    "expected_recovered_gmv": 28270001.97,
+    "optimization_cost": 12945.5,
+    "net_recovered_revenue": 2052092.44,
+    "recovery_rate": 0.7430313418398595,
+    "roi": 158.51782009192382
+  }
+}

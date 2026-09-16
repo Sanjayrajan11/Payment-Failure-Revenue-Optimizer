@@ -1,0 +1,7 @@
+{
+  "train_end": "2025-09-13 12:16:32",
+  "validation_end": "2025-11-07 09:01:44",
+  "training_sample": 150000,
+  "validation_rows": 74940,
+  "test_rows": 74940
+}

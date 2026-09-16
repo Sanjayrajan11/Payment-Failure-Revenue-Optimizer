@@ -1,0 +1,21 @@
+{
+  "total_transactions": 499600,
+  "total_gmv": 1595574999.49,
+  "successful_gmv": 1229532148.12,
+  "failed_gmv": 366042851.37,
+  "at_risk_gmv": 344080290.15,
+  "success_rate": 0.808464771817454,
+  "failure_rate": 0.19153522818254604,
+  "average_transaction_value": 3193.7049629503604,
+  "estimated_lost_revenue": 27526421.97,
+  "expected_recovered_gmv": 235651201.13,
+  "expected_recoverable_revenue": 18852094.88,
+  "revenue_leakage_rate": 0.01725172554019609,
+  "expected_recovery_rate": 0.6539960261146877,
+  "average_recovery_value": 2462.6265911109717,
+  "optimization_cost": 324588.0,
+  "net_recovery_value": 235326613.13,
+  "incremental_net_revenue": 16770502.5,
+  "recovery_roi": 51.66704406817257,
+  "retry_success_rate": 0.7727809742999616
+}

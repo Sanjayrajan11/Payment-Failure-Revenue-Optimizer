@@ -1,0 +1,16 @@
+feature,psi
+transaction_amount,0.000415548889641513
+transaction_hour,5.75119411391652e-05
+is_weekend,0.0
+customer_age,0.00024205334852795454
+is_international,0.0
+is_recurring,0.0
+account_age_days,1.2408825314584186
+customer_transaction_count,1.8157451587841908
+customer_previous_failure_rate,0.32317206559386846
+customer_previous_success_rate,0.5237714023771507
+customer_lifetime_value,1.042341315932297
+fraud_risk_score,7.79082801297098e-05
+retry_count,3.979319319187382e-07
+previous_retry_success,0.0
+failure_risk_score,0.015522042521406635

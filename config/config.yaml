@@ -1,0 +1,52 @@
+dataset_size: 500000
+random_seed: 42
+start_date: '2025-01-01'
+end_date: '2025-12-31'
+retry_cost: 2.00
+maximum_retries: 3
+revenue_margin: 0.08
+organic_recovery_probability: 0.06
+risk_thresholds: [20, 40, 60, 80]
+database_url: sqlite:///data/processed/payguard.db
+model:
+  training_rows: 150000
+  random_forest_trees: 90
+  xgboost_trees: 140
+recovery:
+  Technical Failure: 0.64
+  Gateway Failure: 0.60
+  Bank Decline: 0.28
+  Insufficient Funds: 0.22
+  Authentication Failure: 0.42
+  Fraud/Risk Decline: 0.04
+  Network Failure: 0.58
+  Expired Card: 0.12
+  Invalid Payment Details: 0.16
+  Transaction Limit Exceeded: 0.25
+  Recurring Payment Failure: 0.32
+  Other: 0.20
+action_cost:
+  NO_ACTION: 0
+  RETRY_NOW: 2
+  RETRY_LATER: 2
+  CHANGE_GATEWAY: 3
+  CHANGE_PAYMENT_METHOD: 4
+  CUSTOMER_NOTIFICATION: 0.5
+  MANUAL_REVIEW: 35
+action_uplift:
+  RETRY_NOW: 0.08
+  RETRY_LATER: 0.12
+  CHANGE_GATEWAY: 0.16
+  CHANGE_PAYMENT_METHOD: 0.19
+  CUSTOMER_NOTIFICATION: 0.05
+  MANUAL_REVIEW: 0.04
+
+bank_recovery_adjustments:
+  HDFC Bank: 0.01
+  State Bank of India: -0.01
+  ICICI Bank: 0.005
+preauthorization_relative_risk_reduction:
+  CHANGE_GATEWAY: 0.10
+  CHANGE_PAYMENT_METHOD: 0.15
+  CUSTOMER_NOTIFICATION: 0.04
+  MANUAL_REVIEW: 0.08

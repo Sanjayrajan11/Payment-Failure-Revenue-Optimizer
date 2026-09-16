@@ -1,0 +1,22 @@
+{
+  "raw": {
+    "row_count": 501000,
+    "duplicate_rate": 0.001996007984031936,
+    "null_rate": 0.010937724550898203,
+    "invalid_amount_rate": 0.0003992015968063872,
+    "date_anomaly_rate": 0.0004031936127744511,
+    "categorical_anomalies": 253,
+    "schema_violations": 0,
+    "quality_score": 98.58
+  },
+  "clean": {
+    "row_count": 499600,
+    "duplicate_rate": 0.0,
+    "null_rate": 0.0,
+    "invalid_amount_rate": 0.0,
+    "date_anomaly_rate": 0.0,
+    "categorical_anomalies": 0,
+    "schema_violations": 0,
+    "quality_score": 100.0
+  }
+}

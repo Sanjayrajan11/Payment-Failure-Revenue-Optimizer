@@ -1,0 +1,47 @@
+query,rows,status
+-- Q01: Monthly GMV,12,passed
+-- Q02: Monthly failure rate,12,passed
+-- Q03: Failure and GMV by payment_method,8,passed
+-- Q04: Leakage and recovery by payment_method,8,passed
+-- Q05: Failure and GMV by bank,15,passed
+-- Q06: Leakage and recovery by bank,15,passed
+-- Q07: Failure and GMV by payment_gateway,6,passed
+-- Q08: Leakage and recovery by payment_gateway,6,passed
+-- Q09: Failure and GMV by customer_state,9,passed
+-- Q10: Leakage and recovery by customer_state,9,passed
+-- Q11: Failure and GMV by customer_segment,5,passed
+-- Q12: Leakage and recovery by customer_segment,5,passed
+-- Q13: Failure and GMV by failure_category,13,passed
+-- Q14: Leakage and recovery by failure_category,13,passed
+-- Q15: High value failures,100,passed
+-- Q16: Repeated failure customers,100,passed
+-- Q17: Daily failure trends,365,passed
+-- Q18: Observed retry success,3,passed
+-- Q19: Gateway ranking,6,passed
+-- Q20: Method ranking,8,passed
+-- Q21: Top loss causes,10,passed
+-- Q22: Recovery priority,100,passed
+-- Q23: Customer leakage,100,passed
+-- Q24: Daily spikes versus trailing days,2,passed
+-- Q25: Hourly patterns,24,passed
+-- Q26: Month over month changes,12,passed
+-- Q27: Customer next observed transaction,100,passed
+-- Q28: Latest customer attempt,100,passed
+-- Q29: Rolling daily GMV,365,passed
+-- Q30: Pareto leakage,13,passed
+-- Q31: Retry ceiling violations in recommendations,0,passed
+-- Q32: Action cost and profit,6,passed
+-- Q33: Gateway technical failure share,6,passed
+-- Q34: Bank method interaction,105,passed
+-- Q35: Gateway method interaction,42,passed
+-- Q36: Customer frequency distribution,26,passed
+-- Q37: High risk outcomes,5,passed
+-- Q38: Bank top failure reason,15,passed
+-- Q39: State recovery density,9,passed
+-- Q40: Unprofitable interventions avoided,1,passed
+-- Q41: Merchant category performance,8,passed
+-- Q42: Missing dimension integrity,1,passed
+-- Q43: Value band distribution,3,passed
+-- Q44: Daily incremental profit,365,passed
+-- Q45: Gateway latency,6,passed
+-- Q46: Recovery ROI by action,6,passed

@@ -1,0 +1,66 @@
+feature,mean_absolute_shap_log_odds
+category__payment_method_UPI,0.13723716
+numeric__fraud_risk_score,0.115264885
+numeric__customer_previous_failure_rate,0.11166364
+category__network_type_3G,0.08190472
+numeric__transaction_hour,0.07927912
+numeric__transaction_amount,0.077136286
+numeric__retry_count,0.051894024
+category__payment_gateway_Razorpay,0.040580627
+category__payment_gateway_CCAvenue,0.026521211
+numeric__is_recurring,0.022548089
+category__payment_method_Wallet,0.018322287
+numeric__is_international,0.017339863
+category__payment_gateway_Stripe India,0.012973641
+numeric__account_age_days,0.011489702
+numeric__customer_age,0.010110025
+category__payment_method_BNPL,0.010060587
+category__bank_HDFC Bank,0.009935863
+numeric__customer_lifetime_value,0.009826161
+category__bank_ICICI Bank,0.009237967
+category__bank_State Bank of India,0.007220256
+category__bank_Axis Bank,0.0062289685
+category__payment_method_EMI,0.006041548
+numeric__customer_transaction_count,0.006040765
+category__bank_Canara Bank,0.0059757875
+category__payment_method_Net Banking,0.0055683823
+category__payment_method_Debit Card,0.0053992015
+category__payment_method_Credit Card,0.005325877
+category__bank_AU Small Finance Bank,0.004639289
+category__merchant_category_Education,0.0032868106
+category__network_type_5G,0.0030511387
+category__bank_Bank of Baroda,0.0027611845
+category__bank_Punjab National Bank,0.0022043595
+category__payment_gateway_PayU,0.0018972147
+category__payment_gateway_Cashfree,0.0018962749
+numeric__customer_previous_success_rate,0.0018261072
+category__bank_Yes Bank,0.0015497874
+category__merchant_category_Subscriptions,0.0013050442
+category__customer_segment_High Value Customer,0.0012412008
+category__device_type_Unknown,0.0011094318
+category__customer_segment_Regular Customer,0.0010563631
+category__device_type_Mobile,0.00094300293
+category__network_type_4G,0.0009001871
+category__customer_segment_New Customer,0.0008640726
+category__merchant_category_Services,0.0008326159
+category__bank_IDFC FIRST Bank,0.00082441134
+category__customer_segment_VIP Customer,0.0007550546
+numeric__previous_retry_success,0.00063899555
+category__merchant_category_Healthcare,0.00052531576
+category__network_type_WiFi,0.0004805289
+category__customer_segment_Occasional Customer,0.00041548003
+category__bank_Unknown,0.0004115262
+category__bank_IndusInd Bank,0.00038269986
+category__merchant_category_Food,0.00032443897
+category__device_type_Desktop,0.0003177554
+category__payment_gateway_Unknown,0.0001858065
+numeric__is_weekend,0.00018374868
+category__merchant_category_Travel,0.0001639847
+category__device_type_Tablet,0.00014826468
+category__merchant_category_Electronics,0.00013810552
+category__bank_Federal Bank,0.00010639254
+category__bank_Union Bank of India,6.8530506e-05
+category__merchant_category_Retail,3.924154e-05
+category__payment_method_Unknown,2.6566098e-05
+category__bank_Kotak Mahindra Bank,1.6577727e-05
+category__network_type_Unknown,1.5380096e-05
