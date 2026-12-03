@@ -1,7 +1,7 @@
 # PayGuard Analytics — delivery report
 
 ## A. Project status
-Built and executed as a portfolio simulation. 57 automated tests passed. PostgreSQL server, Docker, Power BI Desktop and browser screenshot validation were unavailable; they are not claimed as verified.
+Built and executed as a portfolio simulation. 57 automated tests passed. Dashboard screenshots were verified in headless Chromium. PostgreSQL server, Docker and Power BI Desktop remain unverified.
 
 ## B. Final architecture
 Raw → Staging → Clean → Features → SQL/ML → Exact paise ledger → Recovery simulation → Constrained optimization → Scenarios → Streamlit/Power BI. See docs/ARCHITECTURE.md.

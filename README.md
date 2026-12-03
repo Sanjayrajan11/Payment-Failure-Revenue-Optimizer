@@ -4,6 +4,14 @@ Python · SQL · Machine Learning · Streamlit · Power BI · INR
 
 This project uses synthetic/simulated payment transaction data for educational and portfolio purposes. Gateway, bank and payment performance metrics do not represent actual company performance.
 
+![Executive overview](assets/screenshots/executive-overview.png)
+
+| Revenue leakage | ML risk scoring |
+|---|---|
+| ![Revenue leakage](assets/screenshots/revenue-leakage.png) | ![ML risk scoring](assets/screenshots/ml-risk-scoring.png) |
+
+![Optimization engine](assets/screenshots/optimization-engine.png)
+
 ## Project overview and business problem
 A failed authorization is an operational event, not automatically lost revenue. PayGuard analyzes why payments fail and prioritizes interventions by estimated incremental business value after cost. The complete synthetic portfolio includes data engineering, relational analytics, prediction, explainability, economic simulation, tests and twelve interactive workspaces.
 
