@@ -1,11 +1,36 @@
 """PayGuard Streamlit application entrypoint."""
 
+import subprocess
+import sys
 import logging
 import os
 import streamlit as st
 from dotenv import load_dotenv
 from src.utils.common import ROOT, DISCLAIMER, setup_logging
 from src.dashboard.views import PAGES, load_data, render
+
+
+@st.cache_resource(show_spinner=False)
+def ensure_dataset(path):
+    """Complete one cold start before any session reads its outputs."""
+    pending = path.with_name(path.name + ".building")
+    if path.exists() and not pending.exists():
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pending.touch()
+    env = os.environ.copy()
+    env.setdefault("DATASET_SIZE", env.get("DEMO_DATASET_SIZE", "60000"))
+    with st.spinner("First launch: generating the demo dataset (about a minute)..."):
+        result = subprocess.run(
+            [sys.executable, "run_pipeline.py"], cwd=ROOT, env=env,
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+        )
+    if result.returncode or not path.exists():
+        st.error("Dataset generation failed.")
+        st.code((result.stderr or result.stdout or "Missing pipeline output.")[-2000:])
+        st.stop()
+    pending.unlink()
+
 
 load_dotenv(ROOT / ".env")
 
@@ -18,13 +43,12 @@ st.markdown(
 )
 st.sidebar.title("PayGuard Analytics")
 st.sidebar.caption("Payment intelligence & recovery")
+st.sidebar.caption("Hosted demo runs a reduced dataset. The full pipeline generates the complete dataset — see the README.")
 page = st.sidebar.radio(
     "Workspace", PAGES, format_func=lambda x: f"{PAGES.index(x) + 1:02d}  {x}"
 )
 path = ROOT / os.getenv("DATA_PATH", "data/processed/analytics.parquet")
-if not path.exists():
-    st.error("Run python run_pipeline.py to generate the dataset.")
-    st.stop()
+ensure_dataset(path)
 all_data = load_data(str(path), path.stat().st_mtime)
 partition = st.sidebar.selectbox(
     "Evaluation period", ["All", "Test", "Validation", "Train"]
